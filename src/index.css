@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme{
+    --color-lightbg:#FFFFFF;
+    --color-header-text:#203656;
+    --color-dot:#FE4F70;
+    --color-darkbg:#142030;
+    
+}
+
