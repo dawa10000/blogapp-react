@@ -1,5 +1,5 @@
 import { FaFacebook } from "react-icons/fa";
-import Navs from "../components/shared/Navs";
+import Navs from "@/components/shared/Navs";
 import { BsInstagram, BsTiktok, BsTwitter, BsYoutube } from "react-icons/bs";
 import { PiPinterestLogo } from "react-icons/pi";
 import { Link } from "react-router-dom";
@@ -33,7 +33,7 @@ const Navbar = () => {
   ];
 
   return (
-    <div className="flex justify-between items-baseline mb-20">
+    <div className="flex justify-between items-baseline mb-10">
       {/* heading title */}
       <h1 className="text-header-text lg:text-5xl md:text-4xl sm:text-3xl text-xl font-extrabold space-x-2 cursor-pointer flex items-baseline">
         <p>Katen</p>
@@ -68,7 +68,9 @@ const Navbar = () => {
         {/* social links */}
         <div className="flex items-center gap-4">
           {socialLinks.map((item: { icon: React.ReactNode; link: string }) => (
-            <Link to={item.link}>{item.icon}</Link>
+            <Link to={item.link} className="text-lg">
+              {item.icon}
+            </Link>
           ))}
         </div>
 
