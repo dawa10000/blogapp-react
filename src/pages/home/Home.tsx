@@ -1,6 +1,9 @@
+import EditorPick from "./EditorPick";
 import { Herosection, HerosectionRight } from "./Herosection";
+import Inspiration from "./Inspiration";
+import Trending from "./Trending";
 
-const Blogs = [
+export const Blogs = [
   {
     category: "recent",
     authorImage:
@@ -79,13 +82,17 @@ const Home = () => {
     // overall page
     <main className="grid grid-cols-3 gap-5">
       {/* left side contentt */}
-      <section className="col-span-2">
+      <section className="col-span-2 flex flex-col gap-10">
         <Herosection
           author="John Doe"
           title="Facts About Business That Will Help You Success"
           category="Fashion"
           updloadedDate="August 23, 2022"
         />
+        <EditorPick />
+        {/* AD Section */}
+        <Trending />
+        <Inspiration />
       </section>
 
       {/* right side content */}

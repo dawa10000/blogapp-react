@@ -1,5 +1,7 @@
+import BlogWithImage from "@/components/shared/BlogWithImage";
+import { SmallBlog } from "@/components/shared/SmallBlogCard";
 import { useEffect, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { useSearchParams } from "react-router-dom";
 
 type HerosectionImageProps = {
   category: string;
@@ -14,30 +16,25 @@ const Herosection = ({
   author,
   updloadedDate,
 }: HerosectionImageProps) => {
+  const authorValue = {
+    name: author,
+    created_at: updloadedDate,
+    image: "",
+  };
+  const formattedData: { data: BlogCardType } = {
+    data: {
+      author: authorValue,
+      title: title,
+      category,
+      content: "",
+      blogImage:
+        "https://themeger.shop/wordpress/katen/wp-content/uploads/2022/08/grant-ritchie-1154815-unsplash-750x540.jpg",
+    },
+  };
   return (
     <section className="flex flex-col gap-10">
       {/* top image section */}
-      <div className="relative p-10 w-full rounded-xl bg-amber-200 min-h-[540px] flex items-end bg-no-repeat bg-center bg-cover bg-[url(https://themeger.shop/wordpress/katen/wp-content/uploads/2022/08/grant-ritchie-1154815-unsplash-750x540.jpg)] ">
-        <div className="w-full h-full bg-gray-700 absolute top-0 right-0 rounded-xl z-10 opacity-60" />
-        <div className="flex flex-col gap-4 items-start z-20">
-          {/*category */}
-          <p
-            className={`bg-dot text-white px-2 py-1 rounded-full w-28 text-center`}
-          >
-            {category}
-          </p>
-
-          {/* title */}
-          <h1 className="text-4xl font-extrabold text-white">{title}</h1>
-
-          {/* author and date */}
-          <p className="flex items-baseline gap-5 font-medium text-gray-300">
-            <span className="hover:text-dot">{author}</span>
-            <span className="w-1.5 h-1.5 rounded-full bg-gray-400"></span>
-            <span className="hover:text-dot">{updloadedDate}</span>
-          </p>
-        </div>
-      </div>
+      <BlogWithImage data={formattedData.data} small={false} />
     </section>
   );
 };
@@ -102,31 +99,4 @@ const HerosectionRight = ({ blogs }: HeroSectionRightProp) => {
   );
 };
 
-export const SmallBlog = ({
-  authorImage,
-  title,
-  date,
-  link,
-}: {
-  authorImage: string;
-  title: string;
-  date: string;
-  link: string;
-}) => {
-  return (
-    <div className="flex gap-4 items-start">
-      <img
-        src={authorImage}
-        alt="author-image"
-        className="w-14 h-14 rounded-full object-cover"
-      />
-      <div className="flex flex-col gap-1">
-        <Link className="text-base font-bold hover:text-dot" to={link}>
-          {title}
-        </Link>
-        <p className="text-sm text-gray-400 font-medium">{date}</p>
-      </div>
-    </div>
-  );
-};
 export { Herosection, HerosectionRight };
