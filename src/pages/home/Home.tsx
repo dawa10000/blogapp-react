@@ -2,6 +2,8 @@ import EditorPick from "./EditorPick";
 import { Herosection, HerosectionRight } from "./Herosection";
 import Inspiration from "./Inspiration";
 import Trending from "./Trending";
+import DescribeCard from "./DescribeCard";
+import PopularPostsosts from "./PopularPosts";   
 
 export const Blogs = [
   {
@@ -89,15 +91,29 @@ const Home = () => {
           category="Fashion"
           updloadedDate="August 23, 2022"
         />
+
         <EditorPick />
+
         {/* AD Section */}
         <Trending />
         <Inspiration />
       </section>
 
       {/* right side content */}
-      <section className="col-auto">
+      <section className="flex flex-col gap-15">
         <HerosectionRight blogs={Blogs} />
+        {/* Descrie card */}
+        <DescribeCard
+          title="Katen"
+          description="Hello, We’re content writer who is fascinated by content fashion, celebrity and lifestyle. We helps clients bring the right content to the right people."
+        />
+        {/* Popular Posts */}
+        <PopularPostsosts
+          header="Popular Posts"
+          image="https://themeger.shop/wordpress/katen/wp-content/uploads/2022/08/thought-catalog-640705-unsplash-96x96.jpg"
+          title="What Can You Do About Fashion Right Now"
+          date="17 August 2022"
+        />
       </section>
     </main>
   );
