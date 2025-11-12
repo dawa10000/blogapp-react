@@ -4,6 +4,7 @@ import Home from "./pages/home/Home";
 import Lifestyle from "./pages/lifestyle/Lifestyle";
 import ViewBlog from "./pages/blog/ViewBlog";
 import Category from "./pages/Category";
+import ShopHero from "./pages/shop/Shop"
 
 const App = () => {
   const routes = createBrowserRouter([
@@ -24,6 +25,10 @@ const App = () => {
           element: <ViewBlog />,
         },
         { path: "/blog/category/:categoryName", element: <Category /> },
+        {
+          path: "/shop",
+          element: <ShopHero/>,
+        },
       ],
     },
   ]);
