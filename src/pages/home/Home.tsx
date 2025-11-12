@@ -4,6 +4,8 @@ import Inspiration from "./Inspiration";
 import Trending from "./Trending";
 import DescribeCard from "./DescribeCard";
 import PopularPosts from "./PopularPosts";
+import ExploreTopics from "./ExploreTopics";
+import Newsletter from "./Newsletter";
 
 export const Blogs = [
   {
@@ -114,6 +116,11 @@ const Home = () => {
           title="What Can You Do About Fashion Right Now"
           date="17 August 2022"
         />
+        {/* Explore Topics */}
+        <ExploreTopics />
+
+        {/* Newsletter */}
+        <Newsletter />
       </section>
     </main>
   );
