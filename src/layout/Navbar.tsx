@@ -35,10 +35,13 @@ const Navbar = () => {
   return (
     <div className="flex justify-between items-baseline mb-10">
       {/* heading title */}
-      <h1 className="text-header-text lg:text-5xl md:text-4xl sm:text-3xl text-xl font-extrabold space-x-2 cursor-pointer flex items-baseline">
+      <Link
+        to={"/"}
+        className="text-header-text lg:text-5xl md:text-4xl sm:text-3xl text-xl font-extrabold space-x-2 cursor-pointer flex items-baseline"
+      >
         <p>Katen</p>
         <div className="w-3 h-3 rounded-full bg-dot" />
-      </h1>
+      </Link>
 
       {/* navs */}
       <Navs

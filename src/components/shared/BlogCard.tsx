@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const BlogCard = (data: BlogCardType) => {
   return (
     <div className="flex flex-col gap-6 rounded-xl ">
@@ -29,7 +31,12 @@ const BlogCard = (data: BlogCardType) => {
 
       {/* Title + Content */}
       <div className="flex flex-col gap-2">
-        <h1 className="text-xl font-bold hover:text-dot">{data.title}</h1>
+        <Link
+          to={`/blog/${data.title.split(" ").join("-")}`}
+          className="text-xl font-bold hover:text-dot"
+        >
+          {data.title}
+        </Link>
         <p className="text-black/40">{data.content}</p>
       </div>
     </div>

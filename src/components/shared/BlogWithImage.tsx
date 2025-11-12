@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const BlogWithImage = ({
   data,
   small = true,
@@ -23,13 +25,14 @@ const BlogWithImage = ({
         </p>
 
         {/* title */}
-        <h1
+        <Link
+          to={`/blog/${data.title.split(" ").join("-")}`}
           className={`${
             small ? "text-2xl font-bold" : "text-4xl font-extrabold"
           }  text-white`}
         >
           {data.title}
-        </h1>
+        </Link>
 
         {/* author and date */}
         <p className="flex items-baseline gap-5 font-medium text-gray-300">

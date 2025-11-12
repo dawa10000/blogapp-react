@@ -18,14 +18,28 @@ export const BlogData: BlogCardType[] = [
   },
   {
     author: {
-      created_at: "August 19, 2022",
-      name: "Katen Doe",
+      created_at: "December 19, 2020",
+      name: "John Doe",
       image:
         "https://themeger.shop/wordpress/katen/wp-content/uploads/2022/08/nick-arnot-321267-unsplash-360x360.jpg",
     },
     blogImage:
       "https://themeger.shop/wordpress/katen/wp-content/uploads/2022/08/aleksander-vlad-Jym19Ty9Dc4-unsplash-750x540.jpg",
-    title: "3 Easy Ways To Make Your iPhone Faster",
+    title: "Tourism world in nepal",
+    content: `The European languages are members of the same family. Their separate
+          existence is a myth. For science, music, sport, etc.`,
+    category: "Nature",
+  },
+  {
+    author: {
+      created_at: "December 19, 2020",
+      name: "Chris evans",
+      image:
+        "https://themeger.shop/wordpress/katen/wp-content/uploads/2022/08/nick-arnot-321267-unsplash-360x360.jpg",
+    },
+    blogImage:
+      "https://themeger.shop/wordpress/katen/wp-content/uploads/2022/08/aleksander-vlad-Jym19Ty9Dc4-unsplash-750x540.jpg",
+    title: "Top 10 fashion in the world",
     content: `The European languages are members of the same family. Their separate
           existence is a myth. For science, music, sport, etc.`,
     category: "Fashion",

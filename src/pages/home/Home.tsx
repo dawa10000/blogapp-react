@@ -3,7 +3,7 @@ import { Herosection, HerosectionRight } from "./Herosection";
 import Inspiration from "./Inspiration";
 import Trending from "./Trending";
 import DescribeCard from "./DescribeCard";
-import PopularPostsosts from "./PopularPosts";   
+import PopularPosts from "./PopularPosts";
 
 export const Blogs = [
   {
@@ -108,7 +108,7 @@ const Home = () => {
           description="Hello, We’re content writer who is fascinated by content fashion, celebrity and lifestyle. We helps clients bring the right content to the right people."
         />
         {/* Popular Posts */}
-        <PopularPostsosts
+        <PopularPosts
           header="Popular Posts"
           image="https://themeger.shop/wordpress/katen/wp-content/uploads/2022/08/thought-catalog-640705-unsplash-96x96.jpg"
           title="What Can You Do About Fashion Right Now"
