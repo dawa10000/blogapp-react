@@ -6,6 +6,7 @@ import DescribeCard from "./DescribeCard";
 import PopularPosts from "./PopularPosts";
 import ExploreTopics from "./ExploreTopics";
 import Newsletter from "./Newsletter";
+import LatestPosts from "./LatestPosts";
 
 export const Blogs = [
   {
@@ -99,6 +100,7 @@ const Home = () => {
         {/* AD Section */}
         <Trending />
         <Inspiration />
+        <LatestPosts/>
       </section>
 
       {/* right side content */}

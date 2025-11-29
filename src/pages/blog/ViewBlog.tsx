@@ -108,7 +108,7 @@ export const BlogSection = ({
           <p className="text-base font-medium">{content}</p>
           <img
             src={blogImage}
-            alt="Blog Image"
+            alt=""
             className="block w-full h-full rounded-lg object-cover"
           />
         </div>

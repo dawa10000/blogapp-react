@@ -9,11 +9,10 @@ const BlogWithImage = ({
 }) => {
   return (
     <div
-      className={`relative  w-full rounded-xl ${
+      className={`relative w-full rounded-xl ${
         small ? "min-h-72 p-4" : "min-h-[540px] p-10"
-      } flex items-end bg-no-repeat bg-center bg-cover bg-[url(${
-        data.blogImage
-      })] `}
+      } flex items-end bg-no-repeat bg-center bg-cover hover:transition-transform duration-300 hover:scale-105`}
+      style={{ backgroundImage: `url(${data.blogImage})` }}
     >
       <div className="w-full h-full bg-gray-700 absolute top-0 right-0 rounded-xl z-10 opacity-60" />
       <div className="flex flex-col gap-4 items-start z-20">
